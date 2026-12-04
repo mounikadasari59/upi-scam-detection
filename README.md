@@ -14,9 +14,29 @@ The application is developed using Python, Streamlit and FastAPI. It provides sc
 - To detect suspicious words and patterns in messages.
 - To help users become aware of UPI-related scams.
 - To provide a simple and user-friendly detection system.
+
+  ## Software Requirements
+
+### Hardware Requirements
+- Computer or Laptop
+- Minimum 4 GB RAM
+- Internet Connection
+
+### Software Requirements
+- Windows Operating System
+- Python 3.x
+- Visual Studio Code
+- Google Chrome or any web browser
+
+### Python Libraries
+- Pandas
+- Scikit-learn
+- Streamlit
+- FastAPI
+- Uvicorn
+- Joblib
   
 ## Project Structure
-
 ```text
 upi-scam-detection/
 ├── app.py                 # Application and prediction endpoint
