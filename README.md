@@ -1,37 +1,120 @@
+
 # UPI Scam Message Detection Using Machine Learning
 
 ## Project Overview
-This project detects potentially fraudulent UPI scam messages using Machine Learning.
 
-It analyzes the entered message and predicts whether it is Legitimate or a Potential Scam.
+This project detects potentially fraudulent UPI scam messages using Machine Learning. It uses TF-IDF text feature extraction and Logistic Regression to classify messages as Legitimate or Potential Scam.
+
+The application is developed using Python, Streamlit and FastAPI. It provides scam risk analysis and is deployed on Render.
+
+## Project Structure
+
+```text
+upi-scam-detection/
+├── app.py                 # Application and prediction endpoint
+├── train.py               # Trains and evaluates the ML model
+├── scam_messages.csv      # Dataset used for training
+├── scam_model.pkl         # Trained machine learning model
+├── requirements.txt       # Required Python libraries
+└── README.md              # Project documentation
+```
+
+## Step 1 — Prepare Your Dataset
+
+The project uses `scam_messages.csv` as its training dataset.
+
+The dataset contains text messages with labels identifying them as Legitimate or Scam. It includes different scam categories and messages in multiple languages, including English, Hindi and Telugu.
+
+Make sure the CSV file is available in the project folder before training.
+
+## Step 2 — Prepare the Project on Your Computer
+
+1. Open the project folder in VS Code.
+2. Check that `app.py`, `train.py`, `scam_messages.csv`, and `requirements.txt` are present.
+3. Open Terminal in VS Code at the project folder.
+
+## Step 3 — Install Dependencies and Train the Model
+
+Windows PowerShell:
+
+```powershell
+pip install -r requirements.txt
+python train.py
+```
+
+Successful training creates or updates the trained model file:
+
+`scam_model.pkl`
+
+The training script also evaluates the model using the available test data.
+
+**Model Evaluation:** The previously reported accuracy was 97.14%, obtained on a small test set of 35 messages. Actual performance depends on the dataset and test split.
+
+## Step 4 — Run and Test the Application
+
+Run the FastAPI application using:
+
+```powershell
+python -m uvicorn app:app --reload
+```
+
+Open the API documentation in your browser:
+
+`http://127.0.0.1:8000/docs`
+
+Use the available API endpoint to enter a message and check its prediction.
+
+To run the Streamlit interface, use:
+
+```powershell
+streamlit run app.py
+```
+
+Use the command only if your `app.py` contains the Streamlit interface; otherwise run the actual Streamlit file.
+
+## Files Used in the Project
+
+- `app.py`: Handles application functionality and message predictions.
+- `train.py`: Trains and evaluates the machine learning model.
+- `scam_messages.csv`: Contains the message dataset.
+- `scam_model.pkl`: Stores the trained machine learning model.
+- `requirements.txt`: Lists the required Python libraries.
+
+## Features
+
+- Detects potentially fraudulent UPI messages.
+- Classifies messages as Legitimate or Potential Scam.
+- Displays scam risk levels.
+- Supports messages in multiple languages.
+- Provides a simple application interface.
+
+## Machine Learning Algorithms and Techniques
+
+- TF-IDF Vectorization
+- Logistic Regression
+- Text Classification
 
 ## Technologies Used
+
 - Python
 - Machine Learning
 - Scikit-learn
+- Pandas
 - TF-IDF Vectorizer
 - Logistic Regression
-- FastAPI
 - Streamlit
-## Project Files
-- app.py – Application code
-- train.py – Model training code
-- scam_messages.csv – Dataset
-- scam_model.pkl – Trained model
-- requirements.txt – Required libraries
+- FastAPI
+- Render
 
-## Live Demo
-https://upi-scam-detection1.onrender.com
+## Live Deployment
 
-## How to Run
-1. Install dependencies:
-   pip install -r requirements.txt
+The application is deployed on Render.
 
-2. Train the model:
-   python train.py
-
-3. Run the application:
-   python -m uvicorn app:app --reload
+**Live Demo:** https://upi-scam-detection1.onrender.com
 
 ## Author
+
 MCA Student Project
+
+**Project Title:** UPI Scam Message Detection Using Machine Learning
+
