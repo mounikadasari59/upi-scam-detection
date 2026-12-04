@@ -12,7 +12,7 @@ It analyzes the entered message and predicts whether it is Legitimate or a Poten
 - TF-IDF Vectorizer
 - Logistic Regression
 - FastAPI
-
+- Streamlit
 ## Project Files
 - app.py – Application code
 - train.py – Model training code
