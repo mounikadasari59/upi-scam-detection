@@ -31,7 +31,6 @@ The application is developed using Python, Streamlit and FastAPI. It provides sc
 ### Python Libraries
 - Pandas
 - Scikit-learn
-- Streamlit
 - FastAPI
 - Uvicorn
 - Joblib
