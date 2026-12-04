@@ -7,6 +7,14 @@ This project detects potentially fraudulent UPI scam messages using Machine Lear
 
 The application is developed using Python, Streamlit and FastAPI. It provides scam risk analysis and is deployed on Render.
 
+ ## Objectives
+
+- To identify potentially fraudulent UPI messages.
+- To classify messages as Legitimate or Potential Scam.
+- To detect suspicious words and patterns in messages.
+- To help users become aware of UPI-related scams.
+- To provide a simple and user-friendly detection system.
+  
 ## Project Structure
 
 ```text
