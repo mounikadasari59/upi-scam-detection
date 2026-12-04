@@ -118,3 +118,12 @@ MCA Student Project
 
 **Project Title:** UPI Scam Message Detection Using Machine Learning
 
+## Team Member Details
+
+**Project Type:** Individual Project
+
+**Student Name:** Mounika Dasari
+
+**Course:** Master of Computer Applications (MCA)
+
+**Project Title:** UPI Scam Message Detection Using Machine Learning
