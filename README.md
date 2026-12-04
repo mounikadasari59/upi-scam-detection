@@ -100,6 +100,22 @@ streamlit run app.py
 
 Use the command only if your `app.py` contains the Streamlit interface; otherwise run the actual Streamlit file.
 
+## Dataset Details
+
+- Dataset File: scam_messages.csv
+- Data Type: Text Messages
+- Languages: English, Hindi and Telugu
+- Labels: Legitimate and Scam
+- Purpose: Used to train and evaluate the Machine Learning model for UPI scam message detection.
+
+  ## Expected Output
+
+- The application accepts a text message as input.
+- The Machine Learning model analyses the message.
+- It predicts whether the message is Legitimate or Potential Scam.
+- It displays the prediction and risk level.
+- This helps users identify suspicious UPI scam messages.
+
 ## Files Used in the Project
 
 - `app.py`: Handles application functionality and message predictions.
